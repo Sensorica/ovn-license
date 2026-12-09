@@ -6,7 +6,7 @@ Thank you for your interest in improving the OVN License. This project benefits 
 
 ### High Priority
 
-- **Legal review**: The license text has not been reviewed by a lawyer. Every point marked UNVERIFIED in `LICENSE.md` needs counsel: enforceability, association standing, the commons stewardship grant, the external-use agreement, and jurisdiction-specific effects. The clauses added from the v2.0 text (sections 7.1, 16, 19 to 21) need the same review.
+- **Legal review**: The license text has not been reviewed by a lawyer. Every point marked UNVERIFIED in `LICENSE.md` needs counsel: enforceability, association standing, the commons stewardship grant, the external-use agreement, and jurisdiction-specific effects. The clauses added from the v2.0 text (Common Framework §7.1, §8, §11, §16, §19 to §21, PARAM-09, and Software Module §6) need the same review.
 - **Open experimental parameters**: Evidence and proposals for PARAM-01 to PARAM-09 (Common Framework §14).
 - **Implementation profiles**: Profiles for P2P economies other than Nondominium, and review of the Holochain profile in [annexes/holochain-profile-cal-1.0.md](annexes/holochain-profile-cal-1.0.md).
 
@@ -60,10 +60,10 @@ Changes to documentation, compatibility analysis, and examples can follow a stan
 
 ## Style Guidelines
 
-- **Prose style** -- Clear, direct, and professional. Avoid marketing language. State trade-offs honestly.
-- **Document structure** -- Follow the existing structure of similar documents in the repository.
-- **Cross-references** -- Use relative links to other documents in the repository.
-- **Examples** -- Include concrete examples where possible. Abstract principles are more useful when illustrated.
+- **Prose style**: Clear, direct, and professional. Avoid marketing language. State trade-offs honestly.
+- **Document structure**: Follow the existing structure of similar documents in the repository.
+- **Cross-references**: Use relative links to other documents in the repository.
+- **Examples**: Include concrete examples where possible. Abstract principles are more useful when illustrated.
 
 ## Code of Conduct
 

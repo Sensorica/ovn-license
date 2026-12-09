@@ -13,7 +13,7 @@ First version of the new line: Tibi's OVN License 0.1 (Common Framework, Softwar
 
 ### Retained from the v2.0 draft
 
-- External-use carve-outs for improving the covered artifact and for interoperability testing (Common Framework §8; v2.0 §6a, §6e).
+- External-use carve-outs for improving the covered artifact and for interoperability testing (Common Framework §8, Software Module §6; v2.0 §6a, §6e).
 - Anti-circumvention of the Layer 1 pool mechanism and a non-zero pool floor (§7.1, §11; v2.0 §5).
 - Network validation as the first enforcement lever (§16; v2.0 §4b).
 - Good faith and a technical safe harbor (§16; v2.0 §7a, §7d).
@@ -42,5 +42,6 @@ First version of the new line: Tibi's OVN License 0.1 (Common Framework, Softwar
 ### Known issues
 
 - Every point marked UNVERIFIED in `LICENSE.md`, and the clauses added from v2.0, need legal review.
+- Several added clauses go a little beyond v2.0 and need Tibi's call: termination after notice by the legal steward (v2.0 was automatic), reinstatement recorded and communicated to the legal steward, survival widened to anti-enclosure, lineage and accrued external-use payments, and network validation extended to lineage and contribution records.
 - Whether the "or any later version" wording needs its own SPDX identifier is open.
 - The dual-licensing reading of the Holochain profile is open (see the annex).

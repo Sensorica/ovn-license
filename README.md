@@ -13,7 +13,7 @@ It has two tracks:
 
 Inside a P2P economy, reciprocity has two layers: an automatic currency pool to first-layer dependencies (Layer 1), and stigmergic commitments answering the needs a dependency publishes (Layer 2).
 
-The license is general: it covers software, hardware designs, documentation, datasets, and methods, on any infrastructure. Nondominium is one implementation profile, not a requirement.
+The license is general: it is designed to cover software, hardware designs, documentation, datasets, and methods, on any infrastructure; 0.1 provides the Software Module only. Nondominium is one implementation profile, not a requirement.
 
 ## What is in this repository
 
@@ -35,7 +35,7 @@ Two earlier texts exist and are not part of this line:
 - **v1.0**, the "OVN License for Digital Resources" with fixed percentage floors, tagged and released on GitHub. Archived in [`history/v1.0/`](history/v1.0/).
 - **v2.0**, a rewrite around a Contribution Distribution Mechanism, never merged. Archived in [`history/v2.0/`](history/v2.0/). The clauses of v2.0 that the 0.1 text lacked were reviewed one by one; those retained are now in `LICENSE.md` (see [`CHANGELOG.md`](CHANGELOG.md)).
 
-The 0.1 version number is lower than 1.0 and 2.0 on purpose: it starts a new line. To keep the old tags from colliding with a future 1.0, they are renamed after this restart (for example `legacy-v1.0`), and the v2.0 branch is kept as the tag `archive/v2.0`.
+The 0.1 version number is lower than 1.0 and 2.0 on purpose: it starts a new line. To keep the old tags from colliding with a future 1.0, they will be renamed after this restart (for example `legacy-v1.0`), and the v2.0 branch will be kept as the tag `archive/v2.0`.
 
 ## How to apply the license
 

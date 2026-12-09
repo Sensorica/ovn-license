@@ -4,7 +4,7 @@ Annex to the OVN License 0.1. Working draft, not legal advice. The interaction o
 
 ## Scope
 
-The OVN License is general: it covers software, hardware designs, documentation, datasets, and methods, on any infrastructure.
+The OVN License is general: it is designed to cover software, hardware designs, documentation, datasets, and methods, on any infrastructure (0.1 provides the Software Module only).
 This profile concerns one case only: a covered artifact that is a Holochain application (hApp), such as a Nondominium Object (NDO) whose software is a hApp.
 For that case it recommends offering the software under both the OVN License 0.1 and the [Cryptographic Autonomy License 1.0](https://opensource.org/license/cal-1-0) (CAL-1.0).
 Nothing in this profile changes the OVN License for other artifacts.

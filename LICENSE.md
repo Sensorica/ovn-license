@@ -151,9 +151,11 @@ Anti-circumvention. Where a covered artifact or economic context implements the 
 - Remove or omit the pool mechanism from the artifact or from any modified version they distribute.
 - Disable it or render it inoperative, whether through code changes, configuration, environment variables, runtime flags, or any other means.
 - Create, distribute, or use any software, patch, configuration, or process whose purpose or effect is to avoid or reduce its operation.
-- Enter into any agreement that waives or limits these obligations.
+- Enter into any agreement with a recipient that waives or limits these obligations, except as the good-faith and technical safe-harbor provisions of §16 allow.
 
 Non-zero floor. Pool parameters may be changed only through the peer governance of the covered artifact or economic context, and the changed parameters must continue to allocate to first-layer dependencies. The pool rate must not be set to zero, to a value so low as to be functionally equivalent to zero, or below the minimum recorded by peer governance for the covered artifact (see PARAM-01).
+
+Diverting currency-denominated benefit away from the settlement rail in order to avoid the pool is circumvention under this section.
 
 Where no pool mechanism is implemented, these anti-circumvention obligations do not apply; the Layer 1 provisions then express the intended reciprocity until a mechanism is added.
 
@@ -188,10 +190,10 @@ Carve-outs from external-use fee and registration obligations. Unless peer gover
 - Research use.
 - Education and teaching use.
 - Personal, non-commercial use by a natural person.
-- Improvement of the covered artifact itself: using, modifying, testing, debugging, or documenting it in order to improve it and submit the improvements to the canonical artifact or its peer-governed context, including such work funded by grants, donations, or volunteer labour.
+- Improvement of the covered artifact itself: using, modifying, testing, debugging, or documenting it in order to improve it, including such work funded by grants, donations, or volunteer labour.
 - Interoperability testing: using the covered artifact to test compatibility, interoperability, or integration with other systems, provided the testing does not itself generate economic benefit from the covered artifact.
 
-Organizational use outside a recognized P2P economic relationship, other than the improvement and interoperability carve-outs above — including non-transactional internal deployment by private, public, or solidarity-sector organizations — remains external use and is subject to external-use agreement and fee obligations, subject to any de minimis threshold and cure period. External-use terms are not fundamentally differentiated by sector.
+Organizational use outside a recognized P2P economic relationship — including non-transactional internal deployment by private, public, or solidarity-sector organizations — remains external use and is subject to external-use agreement and fee obligations, subject to any de minimis threshold and cure period. External-use terms are not fundamentally differentiated by sector. The improvement and interoperability carve-outs above apply to organizations as well as to natural persons; ordinary internal deployment does not become either of them.
 
 These carve-outs do not waive attribution, provenance, lineage, anti-enclosure, or minimum fork-kit obligations. They lower risk for individual research, teaching, personal good-faith uses, and work that improves the commons; they do not authorize enclosure, lineage erasure, or fee-free organizational free-riding.
 
@@ -300,7 +302,7 @@ R12 — Evidence export. The system must export signed contributions, transfers,
 
 The following parameters are hypotheses and should remain governed, not silently hard-coded.
 
-PARAM-01 — upstream pool rate. Fraction of gross currency inflows allocated to first-layer dependencies. Initial hypotheses may be low, for example 1–3 percent, but the proper value is empirical and governance-dependent.
+PARAM-01 — upstream pool rate. Fraction of gross currency inflows allocated to first-layer dependencies. Initial hypotheses may be low, for example 1–3 percent, but the proper value is empirical and governance-dependent. Peer governance records a minimum rate for the covered artifact; the rate may not be zero or functionally equivalent to zero (§7.1).
 
 PARAM-02 — default distribution shape. Default split among ranked dependencies, for example a Zipf-like shape. Different economies may prefer cooperative, natural, or keystone profiles.
 
@@ -316,7 +318,7 @@ PARAM-07 — external-use de minimis threshold. Amount or activity level below w
 
 PARAM-08 — external-use and lineage cure period. Default hypothesis: thirty (30) days from effective notice for curable failures, excluding willful enclosure, falsification of lineage, or other bad-faith evasion.
 
-PARAM-09: unreachable contributor share. What happens to the benefit share of a recognized contributor who cannot be reached after a documented good-faith effort over a governed period (one hypothesis: ninety (90) days). Default hypothesis: the share accrues to the covered artifact's own fund until the contributor is reached again, while the contributor's identity and prior share remain in the contribution history. The economics are complex enough that peer governance should configure this rule rather than inherit a fixed one.
+PARAM-09: unreachable contributor share. What happens to the benefit share of a recognized contributor who cannot be reached after a documented good-faith effort over a governed period (one hypothesis: ninety (90) days). Default hypothesis: the share accrues to the covered artifact’s own fund until the contributor is reached again (amounts already accrued stay with the fund unless peer governance decides otherwise), while the contributor’s identity and prior share remain in the contribution history. The economics are complex enough that peer governance should configure this rule rather than inherit a fixed one.
 
 ### 15. External Dependency Placeholders
 
@@ -339,7 +341,7 @@ The practical weight against dishonest forks and lineage erasure does not rest o
 
 Good faith. A party that makes a good-faith effort to comply with this license is not in violation by reason of unintentional errors, technical failures, or reasonable differences in interpreting its terms.
 
-Technical safe harbor. A technical failure of a Layer 1 pool mechanism, settlement rail, or evidence export (such as a software bug, network outage, or configuration error) that temporarily prevents allocation or recording is not by itself a violation of §7.1 or §11, provided the responsible party makes a good-faith effort to correct the failure within a reasonable time.
+Technical safe harbor. A technical failure of a Layer 1 pool mechanism or its settlement rail (such as a software bug, network outage, or configuration error) that temporarily prevents allocation is not by itself a violation of §7.1 or §11, provided the responsible party makes a good-faith effort to correct the failure within a reasonable time.
 
 Affiliates, contributors, or stewards may identify, document, and initiate procedures addressing suspected violations. For curable failures, notice and the cure period in §8 should ordinarily precede formal enforcement. Formal legal action must be undertaken only by persons or entities authorized under applicable law and governance. This may include a custodian, fiduciary organization, exclusive licensee, enforcement-only assignee, governance-named representative, or other legal steward. The proper structure is jurisdiction-specific and UNVERIFIED until counsel review.
 
@@ -375,9 +377,9 @@ If a provision is unenforceable under applicable law, it should be interpreted o
 
 ### 19. Termination, Reinstatement, and Survival
 
-Suspension for curable failures. When a party fails to comply with external-use, fee, registration, attribution, or inherited-lineage obligations, and does not cure within the cure period after effective notice under §8 and §16, its rights under this license are suspended. They are reinstated automatically once the failure is cured and the party has acted in good faith.
+Suspension for curable failures. When a party fails to comply with external-use, fee, registration, inherited-lineage, or Layer 1 anti-circumvention obligations, and does not cure within the cure period after effective notice under §8, its rights under this license are suspended. They are reinstated automatically once the failure is cured and the party has acted in good faith.
 
-Termination. Rights under this license terminate when a party willfully encloses the covered artifact, falsifies lineage or contribution records, circumvents a Layer 1 pool mechanism contrary to §7.1, or otherwise evades its obligations in bad faith, and the legal steward or another party authorized under §16 has given effective notice. Such conduct is not entitled to the cure period, though peer governance may still accept a cure.
+Termination. Rights under this license terminate when a party willfully encloses the covered artifact, falsifies lineage or contribution records, willfully circumvents a Layer 1 pool mechanism contrary to §7.1, or otherwise evades its obligations in bad faith, and the legal steward or another party authorized under §16 has given effective notice. Such conduct is not entitled to the cure period, though peer governance may still accept a cure.
 
 Reinstatement. Terminated rights may be reinstated by the peer governance of the covered artifact upon a showing that the violation has been cured and that reasonable restitution has been made for value that should have flowed under Layer 1, external-use terms, or other applicable obligations during the violation. Reinstatement is recorded and communicated to the legal steward.
 
@@ -617,7 +619,7 @@ A Group browses the Intents of its first-layer dependency NDOs
   -> The Group creates the Commitment -> its members fulfill it
   -> PPRs are issued to the individual agents who fulfilled it,
      through their Group (Layer 2); an NDO never receives PPRs
-  (Commitments on a dependency's own dependencies are possible but rarer)
+  (Commitments on a dependency’s own dependencies are possible but rarer)
 ```
 
 Layer 1 sustains upstream NDOs as a baseline financial floor. The Nondominium protocol NDO participates as a universal first-layer dependency under the same rules; it has no privileged fixed trickle.
@@ -650,7 +652,7 @@ Unclaimed placeholder flow behavior is an open governance parameter.
 
 ### 6. Nondominium Requirements Reference
 
-The Nondominium implementation profile is specified in `documentation/requirements/post-mvp/ovn-license-integration.md` of the Nondominium repository, reproduced in this license repository as `annexes/nondominium-ovn-license-integration.md`, especially:
+The Nondominium implementation profile is specified in `documentation/requirements/post-mvp/ovn-license-integration.md` on the Nondominium branch `ovn-license-integration` (commit `fd782f5`), reproduced in this license repository as `annexes/nondominium-ovn-license-integration.md`, especially:
 
 - `REQ-OVN-L-*` for software-module minimum features.
 - `REQ-OVN-PROTO-*` for protocol NDO anchoring and mandatory HardLinks.
