@@ -1,7 +1,8 @@
 # OVN License for Digital Resources
 
+> [!WARNING]
 > NOTE: Do not take this as the canonical version of the OVN license ! Work is still being done on the OVN license, things have not been stabilized yet, but progress is rapidly made. See issue https://github.com/Sensorica/ovn-license/issues/1#issue-6852572579
-
+>
 > The following is an old version of the OVN license.
 > This license is a working draft seeking community review from legal experts, open-source practitioners, and commons-oriented organizations. It has not been reviewed by a lawyer and is not OSI-approved. See [CHANGELOG.md](CHANGELOG.md) for known issues.
 
