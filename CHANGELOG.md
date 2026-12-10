@@ -1,39 +1,47 @@
 # Changelog
 
-All notable changes to the OVN License for Digital Resources will be documented in this file.
+Versioning restarts at v0.1.0 with the OVN License 0.1. The earlier v1.0 and v2.0 texts and their changelogs are archived in `history/`.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+## [0.1.0] - Unreleased
 
-## [1.0] - 2025-01-01
+First version of the new line: Tibi's OVN License 0.1 (Common Framework, Software Module, Nondominium implementation profile), with the v2.0 clauses retained after review on 9 December 2026.
 
-### Added
-- Initial release of the OVN License for Digital Resources.
-- Definitions for Work, Contributor, Contribution Pie-Chart, Use, Non-Commercial Entities, Commercial Entities, and Material Benefits (Section 0).
-- License grant for any purpose subject to conditions (Section 1).
-- Redistribution obligations requiring license and pie-chart inclusion (Section 2).
-- Economic reciprocity tiers: 0.5% minimum for non-commercial entities, 2% minimum for commercial entities (Section 3).
-- Automatic termination on violation with 30-day cure period (Section 4).
-- No warranty disclaimer (Section 5).
-- Application instructions with header template (Section 6).
-- Reference materials linking to GPLv3, Peer Production License, and OVN Wiki.
+### The base text
 
-### Known Issues
+- `LICENSE.md` starts from `writing/v0.1/OVN-license-0.1.md`, which stays as the readable reference text.
+- SPDX custom identifier `LicenseRef-OVN-0.1`.
 
-The following issues are documented for transparency and will be addressed in future versions:
+### Retained from the v2.0 draft
 
-1. **GPLv3 Framing Ambiguity** -- The preamble states the license "builds on the GNU General Public License v3 (GPLv3)" but does not incorporate GPLv3 terms by reference, does not include GPLv3 section numbering, and adds obligations (economic reciprocity) that conflict with GPLv3 Section 7. This creates confusion about whether works under this license are GPLv3-compatible. Clarification: this license is standalone and GPLv3-inspired, not a GPLv3 extension. See [RATIONALE.md](RATIONALE.md) for details.
+- External-use carve-outs for improving the covered artifact and for interoperability testing (Common Framework §8, Software Module §6; v2.0 §6a, §6e).
+- Anti-circumvention of the Layer 1 pool mechanism and a non-zero pool floor (§7.1, §11; v2.0 §5).
+- Network validation as the first enforcement lever (§16; v2.0 §4b).
+- Good faith and a technical safe harbor (§16; v2.0 §7a, §7d).
+- Termination, reinstatement, and survival, tied to the cure period and the legal steward (§19; v2.0 §8).
+- No warranty and limitation of liability, adapted to every artifact category (§20; v2.0 §9).
+- Later versions of the license (§21; v2.0 §10).
 
-2. **Definition Precision** -- Several definitions would benefit from greater precision:
-   - "Material Benefits" includes "monetizable advantage" which is broad and difficult to measure.
-   - "Non-Commercial Entities" lists specific organizational types but the boundary between non-commercial and commercial use is not always clear (e.g., a cooperative selling software).
-   - "Use" covers a broad range of activities; not all should trigger economic reciprocity (e.g., personal use with no material benefit).
+### Changed from the reference text
 
-3. **Reciprocity Mechanism Gaps** -- The license requires benefit allocation but does not specify:
-   - How "Material Benefits" are calculated or reported.
-   - What "transparently and in good faith" means in practice.
-   - Who verifies compliance or adjudicates disputes.
-   - Payment frequency, methods, or minimum thresholds for triggering payment.
+- PARAM-09: the share of an unreachable contributor, by default to the artifact's own fund, configurable by peer governance (v2.0 §3d had a fixed rule).
+- Nondominium profile, Part III §2: in Layer 2 the Group commits, most often toward its direct first-layer dependencies, and PPRs go to individual agents through their Group, never to an NDO.
 
-4. **Unspecified Pie-Chart Format** -- The license references a "Contribution Pie-Chart" but v1.0 does not define its format, required fields, or validation rules. A draft specification is provided separately in [spec/contribution-pie-chart.md](spec/contribution-pie-chart.md).
+### Repository
 
-5. **Invalid SPDX Syntax** -- The SPDX identifier `OVN Digital-1.0` contains a space, which is not valid SPDX syntax. The correct format for a custom identifier would be `LicenseRef-OVN-Digital-1.0`. This will be corrected in a future version; the v1.0 text is preserved as-is for the initial release.
+- `writing/` moved to `writing/v0.1/`, one folder per version.
+- Annexes: the Nondominium REQ-OVN requirements (from Nondominium commit `fd782f5`) and a Holochain profile recommending dual licensing with CAL-1.0.
+- Contribution Pie-Chart schema 0.2, rewritten as the minimum fork kit record.
+- v1.0 and v2.0 files archived in `history/`.
+
+### Not carried over from v2.0
+
+- The Contribution Distribution Mechanism and Transactional Activity as the trigger: 0.1 uses the two tracks and two layers instead.
+- The broad exclusion of non-transactional internal use: in 0.1, organizational internal use outside a P2P relationship stays external use (Tibi's choice).
+- `RATIONALE.md`, the compatibility analyses, and the examples, archived in `history/v2.0/`.
+
+### Known issues
+
+- Every point marked UNVERIFIED in `LICENSE.md`, and the clauses added from v2.0, need legal review.
+- Several added clauses go a little beyond v2.0 and need Tibi's call: termination after notice by the legal steward (v2.0 was automatic), reinstatement recorded and communicated to the legal steward, survival widened to anti-enclosure, lineage and accrued external-use payments, and network validation extended to lineage and contribution records.
+- Whether the "or any later version" wording needs its own SPDX identifier is open.
+- The dual-licensing reading of the Holochain profile is open (see the annex).

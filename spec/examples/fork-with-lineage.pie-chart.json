@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.2",
+  "license": { "id": "LicenseRef-OVN-0.1", "version": "0.1", "module": "software", "or_later": true },
+  "artifact": {
+    "name": "example-ndo-fork",
+    "canonical_id": "https://example.org/git/example-ndo-fork",
+    "repository": "https://example.org/git/example-ndo-fork",
+    "version": "1.0.0",
+    "property_regime": "nondominium"
+  },
+  "lineage": {
+    "upstream": [
+      { "canonical_id": "https://example.org/git/example-ndo", "repository": "https://example.org/git/example-ndo", "version": "2.4.0", "relation": "fork" }
+    ],
+    "dependencies": [
+      { "name": "Example protocol NDO", "canonical_id": "ndo:uhCkk-example-protocol", "relation": "component", "rank": 1 },
+      { "name": "Example external library", "canonical_id": "ndo:uhCkk-example-placeholder", "relation": "use", "rank": 2, "placeholder": true }
+    ]
+  },
+  "contributors": [
+    { "identifier": "agent:uhCAk-example-a", "name": "Example contributor A", "kind": "person", "roles": ["development"], "share": 55, "inherited_from": "https://example.org/git/example-ndo" },
+    { "identifier": "agent:uhCAk-example-b", "name": "Example contributor B", "kind": "person", "roles": ["documentation"], "share": 30, "status": "unreachable", "inherited_from": "https://example.org/git/example-ndo" },
+    { "identifier": "agent:uhCAk-example-c", "name": "Example contributor C", "kind": "person", "roles": ["testing"], "share": 15 }
+  ],
+  "stewardship": {
+    "legal_steward": { "name": "Example custodian association", "identifier": "https://example.org/custodian", "designated": "2026-11-01", "record": "https://example.org/governance/steward-2026-11-01" },
+    "grants": "https://example.org/evidence/stewardship-grants.json"
+  },
+  "settlement": [
+    { "purpose": "layer1-pool", "kind": "wallet", "destination": "wallet:example-pool" },
+    { "purpose": "external-use", "kind": "custodian-account", "destination": "https://example.org/custodian/pay" }
+  ],
+  "governance": {
+    "description": "Peer governance of the example NDO; parameter changes are recorded as governance decisions.",
+    "record": "https://example.org/governance",
+    "benefit_redistribution": "https://example.org/governance/bra",
+    "parameters": { "PARAM-01": "2%", "PARAM-02": "zipf", "PARAM-09": "fund, 90 days" }
+  },
+  "evidence": [
+    { "kind": "contribution-export", "location": "https://example.org/evidence/contributions-2026-12.json", "format": "valueflows-json", "signed": true },
+    { "kind": "ppr-export", "location": "https://example.org/evidence/pprs-2026-12.json", "format": "nondominium-ppr", "signed": true },
+    { "kind": "content-hash", "location": "https://example.org/evidence/manifest.sha256", "format": "sha256" }
+  ],
+  "metadata": { "created": "2026-12-09", "last_updated": "2026-12-09", "generated_by": "example export tool" },
+  "history": [
+    { "date": "2026-12-09", "description": "Forked from example-ndo 2.4.0; contributor B unreachable since 2026-09-01, share accrues to the fund (PARAM-09).", "shares_snapshot": { "agent:uhCAk-example-a": 55, "agent:uhCAk-example-b": 30, "agent:uhCAk-example-c": 15 } }
+  ]
+}

@@ -1,74 +1,51 @@
-# OVN License for Digital Resources
+# OVN License
 
 > [!WARNING]
-> NOTE: Do not take this as the canonical version of the OVN license ! Work is still being done on the OVN license, things have not been stabilized yet, but progress is rapidly made. See issue https://github.com/Sensorica/ovn-license/issues/1#issue-6852572579
->
-> The following is an old version of the OVN license.
-> This license is a working draft seeking community review from legal experts, open-source practitioners, and commons-oriented organizations. It has not been reviewed by a lawyer and is not OSI-approved. See [CHANGELOG.md](CHANGELOG.md) for known issues.
+> Working draft. Not legal advice. The OVN License 0.1 has not been reviewed by counsel and is not OSI-approved. Points whose legal effect is unknown are marked UNVERIFIED in the text.
 
-## What Is This?
+The OVN License is a framework for sharing, improving, using, and economically reproducing productive resources held in commons or under a nondominium property regime.
+Open licenses protect the freedom to access, study, use, modify, and redistribute shared artifacts; the OVN License extends that protection to the economic relationships that sustain them.
 
-The OVN License for Digital Resources is a copyleft license designed for commons-based peer production. It ensures that software remains free and open while requiring users who derive material benefits to share a portion of those benefits with contributors, proportional to their contributions as recorded in a Contribution Pie-Chart.
+It has two tracks:
 
-## Quick Start
+- **P2P economy track.** Inside a recognized P2P economic context, reciprocity runs through contribution accounting, peer governance, lineage records, commitments, and benefit redistribution.
+- **External-use track.** Outside such a context, reciprocity runs through an external-use agreement whose terms peer governance sets.
 
-To apply this license to your project:
+Inside a P2P economy, reciprocity has two layers: an automatic currency pool to first-layer dependencies (Layer 1), and stigmergic commitments answering the needs a dependency publishes (Layer 2).
 
-1. **Copy `LICENSE.md`** into your project root.
-2. **Create a `pie-chart.json`** file listing contributors, their shares, and roles. See [spec/contribution-pie-chart.md](spec/contribution-pie-chart.md) for the format and [spec/examples/](spec/examples/) for templates.
-3. **Add a header** to each source file (or your README):
-   ```
-   This work is licensed under the OVN License For Digital Resources v1.0
-   Redistribution and Use require compliance with reciprocity terms.
-   See LICENSE file and accompanying Contribution Pie-Chart.
-   Copyright (c) [year] [your name or organization]
-   ```
+The license is general: it is designed to cover software, hardware designs, documentation, datasets, and methods, on any infrastructure; 0.1 provides the Software Module only. Nondominium is one implementation profile, not a requirement.
 
-## Key Concepts
+## What is in this repository
 
-- **Contribution Pie-Chart** -- A machine-readable file that records each contributor's share of the project. It travels with the source code and governs benefit distribution. See the [specification](spec/contribution-pie-chart.md).
+| Path | What it is |
+|---|---|
+| [`LICENSE.md`](LICENSE.md) | The license text: OVN License 0.1, Common Framework, Software Module, and the Nondominium profile, with the legal clauses retained from the v2.0 draft. |
+| [`writing/v0.1/OVN-license-0.1.md`](writing/v0.1/OVN-license-0.1.md) | The readable reference text of 0.1, without the added legal clauses. It shows the intentions with less weight. |
+| [`writing/v0.1/`](writing/v0.1/) | The writing set that produced 0.1: the article [`publish.md`](writing/v0.1/publish.md), research log, sources, reviews, and the record of human input. Each version gets its own folder. |
+| [`annexes/`](annexes/) | The Nondominium requirements cited by Part III, and the Holochain profile (dual licensing with CAL-1.0). |
+| [`spec/`](spec/) | The Contribution Pie-Chart, schema 0.2: a portable minimum fork kit record. |
+| [`history/`](history/) | The earlier texts, v1.0 and the never-merged v2.0, with their changelogs, rationale, compatibility analyses, examples, and pie-chart schema 0.1. |
 
-- **Reciprocity Tiers** -- The license distinguishes between non-commercial entities (cooperatives, nonprofits, commoners) who owe a minimum of 0.5% of material benefits, and commercial entities who owe at least 2%. Both tiers distribute according to the pie-chart.
+## Versions
 
-- **Cure Period** -- If you violate the license terms, you have 30 days to cure the violation and have your rights reinstated by the contributor community. This encourages good-faith compliance over punitive enforcement.
+Versioning restarts at **v0.1.0** with this text, following semantic versioning. Versions below 1.0 are working drafts.
 
-## Repository Contents
+Two earlier texts exist and are not part of this line:
 
-```
-LICENSE.md                   The license text (v1.0)
-README.md                    This file
-CHANGELOG.md                 Version history and known issues
-RATIONALE.md                 Design choices and legal context
-CONTRIBUTING.md              How to propose changes
+- **v1.0**, the "OVN License for Digital Resources" with fixed percentage floors, tagged and released on GitHub. Archived in [`history/v1.0/`](history/v1.0/).
+- **v2.0**, a rewrite around a Contribution Distribution Mechanism, never merged. Archived in [`history/v2.0/`](history/v2.0/). The clauses of v2.0 that the 0.1 text lacked were reviewed one by one; those retained are now in `LICENSE.md` (see [`CHANGELOG.md`](CHANGELOG.md)).
 
-spec/
-  contribution-pie-chart.md          Pie-Chart specification (draft v0.1)
-  contribution-pie-chart.schema.json JSON Schema for validation
-  examples/                          Example pie-chart files
+The 0.1 version number is lower than 1.0 and 2.0 on purpose: it starts a new line. To keep the old tags from colliding with a future 1.0, they will be renamed after this restart (for example `legacy-v1.0`), and the v2.0 branch will be kept as the tag `archive/v2.0`.
 
-compatibility/
-  README.md                  Compatibility overview
-  CAL-1.0.md                 Cryptographic Autonomy License analysis
-  AGPLv3.md                  AGPL v3 interaction analysis
-  GPLv3.md                   GPL v3 relationship clarification
-  MIT-Apache2.md             Permissive license interactions
+## How to apply the license
 
-examples/
-  holochain-happ/            Applying the license to a Holochain hApp
-  python-service/            Applying the license to a Python service
-  documentation/             Applying the license to documentation
-```
+1. Copy `LICENSE.md` into your project root.
+2. Declare it in machine-readable metadata with the custom identifier `LicenseRef-OVN-0.1` (`Cargo.toml`, `package.json`, or a REUSE header `SPDX-License-Identifier: LicenseRef-OVN-0.1`). It is not an SPDX-listed or OSI-approved identifier.
+3. To accept later versions, state "OVN License 0.1 or any later version" (Common Framework §21).
+4. Keep a minimum fork kit record. A `pie-chart.json` following [`spec/`](spec/) is one way, and P2P tooling can generate it.
 
-## Related Projects
-
-- **[Sensorica](https://www.sensorica.co/)** -- The Open Value Network that originated the principles behind this license.
-- **[OVN Wiki](https://ovn.world/)** -- Documentation on OVN governance, contribution accounting, and the pie-chart concept.
-- **[NRP-CAS](https://speakerdeck.com/mikorizal/open-value-network-nrp-accounting)** -- Network Resource Planning / Contribution Accounting System, the software that pioneered contribution tracking in value networks.
+For a Holochain application, see the [Holochain profile](annexes/holochain-profile-cal-1.0.md): it recommends offering the software under both the OVN License and the Cryptographic Autonomy License 1.0.
 
 ## Contributing
 
-We welcome contributions, especially from legal professionals, open-source license experts, and practitioners of commons-based peer production. See [CONTRIBUTING.md](CONTRIBUTING.md) for the process.
-
-## License for This Repository
-
-The contents of this repository (documentation, specification, examples) are licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). The license text itself (`LICENSE.md`) may be freely copied and applied to your projects as described in Section 6 of the license.
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). Legal review is the first need. Discussion of the license's direction: [issue #1](https://github.com/Sensorica/ovn-license/issues/1).
