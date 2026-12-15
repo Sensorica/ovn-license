@@ -18,9 +18,9 @@ detail: "La 0.1 n'est plus une licence logicielle avec un pie chart : c'est un c
 
 - [Sensorica/ovn-license](https://github.com/Sensorica/ovn-license), dépôt public, branche par défaut `main`.
 - [Branche writing/ovn-license-0.1](https://github.com/Sensorica/ovn-license/tree/writing/ovn-license-0.1), commit [fc8f0c5](https://github.com/Sensorica/ovn-license/commit/fc8f0c5) ; texte : [writing/OVN-license-0.1.md](https://github.com/Sensorica/ovn-license/blob/writing/ovn-license-0.1/writing/OVN-license-0.1.md).
-- [Branche v2.0](https://github.com/Sensorica/ovn-license/tree/v2.0), commit [826f614](https://github.com/Sensorica/ovn-license/commit/826f614) (24 février 2026), avec [LICENSE.md](https://github.com/Sensorica/ovn-license/blob/v2.0/LICENSE.md), [CHANGELOG.md](https://github.com/Sensorica/ovn-license/blob/v2.0/CHANGELOG.md), [RATIONALE.md](https://github.com/Sensorica/ovn-license/blob/v2.0/RATIONALE.md).
+- [Branche v2.0](https://github.com/Sensorica/ovn-license/tree/archive/v2.0), commit [826f614](https://github.com/Sensorica/ovn-license/commit/826f614) (24 février 2026), avec [LICENSE.md](https://github.com/Sensorica/ovn-license/blob/archive/v2.0/LICENSE.md), [CHANGELOG.md](https://github.com/Sensorica/ovn-license/blob/archive/v2.0/CHANGELOG.md), [RATIONALE.md](https://github.com/Sensorica/ovn-license/blob/archive/v2.0/RATIONALE.md).
 - [Issue #1 « Must be completely revamped »](https://github.com/Sensorica/ovn-license/issues/1) de Tibi (7 décembre) et sa note dans le [README de main](https://github.com/Sensorica/ovn-license/blob/main/README.md).
-- [Release v1.0](https://github.com/Sensorica/ovn-license/releases/tag/v1.0), seule release publiée, marquée « Latest ».
+- [Release v1.0](https://github.com/Sensorica/ovn-license/releases/tag/legacy-v1.0), seule release publiée, marquée « Latest ».
 - Côté Nondominium : [issue #217](https://github.com/Sensorica/nondominium/issues/217) (adopter la v2.0 et un `pie-chart.json`), [issue #218](https://github.com/Sensorica/nondominium/issues/218) (valider le `pie-chart.json` en CI), branche [ovn-license-integration](https://github.com/Sensorica/nondominium/tree/ovn-license-integration) de Tibi, sans PR, qui porte les `REQ-OVN-*` cités par la 0.1.
 
 ## État des lieux {wide}
