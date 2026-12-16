@@ -17,7 +17,7 @@ Graphical map of how the OVN License is designed to operate on the Nondominium s
 
 **Updated 2026-12-15.** Diagrams 1 and 2 follow [`LICENSE.md`](../../../LICENSE.md) as merged in #2 (the 0.1 text with the retained v2.0 clauses) and the decisions recorded in the 0.1-to-main brainstorm board, kept in this folder as the reference for this version: [`brainstorm-0.1-vers-main.md`](../brainstorm-0.1-vers-main.md) (source) and [`brainstorm-0.1-vers-main.html`](../brainstorm-0.1-vers-main.html) (offline page). Changes: in Layer 2 the Group commits, mostly toward its direct dependencies, and PPRs go to individual agents through their Group, never to an NDO; the Layer 1 pool has a non-zero floor and anti-circumvention (§7.1); two external-use carve-outs, improving the work and interoperability testing (§8); the four enforcement levers with network validation first (§16); suspension, termination, reinstatement and survival (§19); no warranty (§20); later versions (§21); the unreachable contributor share (PARAM-09); the minimum fork kit record (`spec/`, pie-chart schema 0.2); the Holochain profile with CAL-1.0 (`annexes/`).
 
-Rendered image: [`ovn-license-nondominium.png`](./ovn-license-nondominium.png). It illustrates the diagrams as they stood before the 2026-12-15 update.
+Rendered image: [`ovn-license-nondominium.png`](./ovn-license-nondominium.png), regenerated on 2026-12-15 from Diagram 1 with an image model (Nano Banana, reference: the previous illustration) and corrected by hand where the model misspelled a heading and repeated a bullet. The Mermaid source above is authoritative where the two differ.
 
 ---
 
