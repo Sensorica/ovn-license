@@ -1,3 +1,12 @@
+---
+provenance:
+  human_contribution: [brief, structural decisions, model corrections, diagram requests, all card decisions, Tibi's position relayed]
+  assistant: claude (SoushAI, Claude Code)
+  assistant_role: repository analysis, drafting, diagrams, decision cards, folding comments
+  reviewed: true
+  verification: repository facts checked with git and gh in session; legal reading unverified by counsel
+---
+
 # Licence OVN : *la 0.1 de Tibi vers main*
 
 > **SoushAI analysis.** Drafted by Soushi's AI assistant, reviewed and shared by Soushi.
@@ -408,3 +417,33 @@ Chaque étape est publique ou destructive : SoushAI ne la lance que sur la répo
   picked: 1
   answer: "Soushi, 15 décembre à 18 h 25 : rédiger ici d'abord."
 ```
+
+---
+
+## Provenance {wide}
+
+**Question.** Comment faire passer la version 0.1 de Tibi sur `main` et repartir de là pour les releases et les tags, sans perdre aucune bonne idée de la branche v2.0 ?
+
+**Apport humain.** Soushi a lancé le travail le 8 décembre à 22 h : comparer la branche de Tibi à la v2.0, amener la 0.1 sur `main`, remettre les releases et les tags à zéro, ne perdre aucune bonne idée de la v2.0, et trier ces idées dans un brainstorm.
+Sur ce board, entre 22 h 26 et 0 h 21, il a épinglé quatorze commentaires, écrit deux commentaires généraux et un message, puis tranché les onze cartes ; le 15 décembre à 18 h 25, il a tranché les cinq cartes « Après la fusion ».
+Ses commentaires portent les décisions de structure : le dépôt et ses releases font foi ; `LICENSE.md` devient la version juridique finale avec le jargon de la v2.0, et le texte de Tibi reste la référence lisible des intentions ; `writing/` garde un dossier par version ; le fichier REQ-OVN de Nondominium entre comme annexe ; les anciens tags sont renommés et le redémarrage du versionnage est écrit noir sur blanc.
+Il a transmis la position de Tibi : toute la v2.0 a été prise en compte, sauf l'exclusion large de l'usage interne non transactionnel.
+Il a corrigé le modèle : c'est le Group qui s'engage en couche 2, surtout envers ses dépendances directes, et les PPR vont aux agents individuels par leurs Groups, jamais aux NDO.
+
+**Comment cela a façonné le texte.** La correction sur la couche 2 a fait redessiner les figures 2 et 3, et a fait voir que la partie III §2 du texte 0.1 disait l'inverse ; la correction est passée dans `LICENSE.md` avec la PR #2.
+Ses demandes sur les diagrammes (mieux voir la cascade, nommer chaque flèche, essayer un diagramme entités-relations, ajouter un NDO B) ont donné la cascade sur trois niveaux de la figure 2, le partage du pool par rang et le diagramme entités-relations de la figure 3.
+Son « Ce n'est pas clair » sur les exclusions de développement et d'interopérabilité a fait réécrire la carte autour d'un exemple concret.
+Sa remarque sur le contributeur injoignable (le fonds du NDO par défaut, mais configurable vu la complexité économique) est devenue PARAM-09 ; sa question sur la CAL-1.0 pour les NDO qui sont des applications Holochain est devenue la carte du profil Holochain ; « On peut le ranger » a envoyé `RATIONALE.md` dans l'archive.
+Les onze réponses du 9 décembre suivent toutes l'option que l'assistant recommandait ; le 15 décembre, il s'en est écarté deux fois : attendre la relecture de Tibi avant le tag v0.1.0, et garder la branche `writing/ovn-license-0.1`.
+
+**Apport de l'assistant.** SoushAI, l'assistant IA de Soushi (Claude, dans Claude Code), a lu les branches `main`, `v2.0` et `writing/ovn-license-0.1` avec git, l'issue #1 avec gh, le journal de la séance au Lab avec Tibi et la branche `ovn-license-integration` de Nondominium.
+Il a écrit tout le texte du board : l'état des lieux, la comparaison, les stickies, les diagrammes, les cartes de décision avec leurs options et ses recommandations, puis le plan de la PR.
+Il a replié chaque commentaire et chaque réponse dans le board au fil de la soirée, sous la supervision de Soushi, et a délégué une tâche à un sous-agent.
+
+**État de vérification.** Les faits sur le dépôt (commits, branches, tags, fichiers, issues) ont été lus avec git et gh pendant les sessions ; ceux de « Après la fusion » ont été revérifiés le 15 décembre.
+Aucune page web n'a été consultée.
+La lecture juridique (ce que la v2.0 apporte, ce qui manque à la 0.1) est l'analyse de l'assistant, tranchée par Soushi mais relue par aucun juriste : les clauses restent UNVERIFIED.
+Les positions prêtées à Tibi viennent de Soushi et de `human_input_log.md`, pas de Tibi directement.
+Les mêmes apports sont consignés dans [`human_input_log.md`](human_input_log.md) (entrées 24 à 26), [`methodology_and_human_contribution.md`](methodology_and_human_contribution.md) et [`research_log.md`](research_log.md) (sources 29 et 30).
+
+Sacha Pignot, Montréal, 15 décembre 2026.

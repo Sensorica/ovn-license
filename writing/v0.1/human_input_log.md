@@ -137,3 +137,21 @@
 - **Step**: WriteStory Revise pass on the garden story
 - **Human input**: Length is acceptable. Flow and some phrases are still wrong, including the watering paragraph that announces "the water tells a different story" and lands on an aphorism. Use the WriteStory Revise workflow and try again.
 - **Cognitive contribution type**: Correction
+
+## Entry 24
+
+- **Step**: 0.1 to main (comparison with the v2.0 branch, brainstorm board)
+- **Human input**: Pull Tibi's new branch `writing/ovn-license-0.1`, compare it with the `v2.0` branch, bring 0.1 to `main`, and restart the releases and tags from this point; make sure no good v2.0 idea is missing, and select the missing ideas through a brainstorm. On the board: the repository and its releases are now the source of truth; `LICENSE.md` is the final legal version, including the v2.0 legal language not yet in 0.1, while Tibi's 0.1 text stays as the readable reference of intentions; `writing/` stays as archive and working surface, one subfolder per version; the Nondominium REQ-OVN file enters the repository as an annex; Nondominium issues #217 and #218 are rewritten for 0.1; old tags are renamed so they do not conflict with the real 1.0, and the restart of semantic versioning is stated explicitly; `RATIONALE.md` is archived. Relayed Tibi's position: every v2.0 point was taken into account except the broad exclusion of internal non-transactional use (see Entry 19).
+- **Cognitive contribution type**: Goal-setting / Selection / Correction
+
+## Entry 25
+
+- **Step**: Brainstorm board, model corrections and clause selection
+- **Human input**: In Layer 2 the Group commits, not the NDO; such commitments happen mostly between a Group and its direct dependencies, deeper ones being possible but marginal. PPRs apply to individual agents, through their Groups, never to NDOs (Part III §2 of the 0.1 text said otherwise and was corrected in `LICENSE.md`). Diagram requests: show the cascade better, label every arrow, try an entity-relationship diagram, add a sibling NDO B to show how a pool splits among several dependencies. Unreachable contributor: the NDO fund by default, but configurable because of the economic complexity (now PARAM-09). Asked whether NDOs that are Holochain applications should add CAL-1.0 clauses in a dual-licensing context, the license itself not being Holochain-only. Found the development and interoperability exclusions unclear until they were rewritten around an example. Decided the eleven cards: name "OVN License" with tags v0.1.0, v0.2.0…; an archive/v2.0 tag, then delete the branch; the readable text at `writing/v0.1/OVN-license-0.1.md`, linked from the README; retain warranty and liability, termination, reinstatement and survival tied to §16 and the steward, Layer 1 pool anti-circumvention and non-zero floor, network validation as the first lever of §16, good faith, technical failure and later versions; add the improvement and interoperability carve-outs; remake `pie-chart.json` as the minimum fork kit export format; a Holochain profile recommending OVN + CAL-1.0 dual licensing.
+- **Cognitive contribution type**: Correction / Selection / Reframing
+
+## Entry 26
+
+- **Step**: Post-merge (tags, board publication, diagram sync, provenance)
+- **Human input**: Squash-merge the 0.1 pull request (#2) into `main`. Then: wait for Tibi's review before tagging v0.1.0; rename `v1.0` to `legacy-v1.0` and remove "Latest"; archive, then delete the `v2.0` branch; keep `writing/ovn-license-0.1`; draft the #217 and #218 rewrites on the board before posting them. Publish the brainstorm board in `writing/v0.1/` as the reference for this version; update diagrams 1 and 2 in `diagrams/ovn-license-nondominium.md` from the brainstorm and the merged license, and regenerate the illustration `diagrams/ovn-license-nondominium.png` from them; add the Provenance block of the session that created the board, and record it in this log and the writing folder.
+- **Cognitive contribution type**: Selection / Goal-setting
