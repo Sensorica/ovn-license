@@ -374,6 +374,26 @@ Human correction: version labels “1.0” / “0.1” are not meaningful compet
   - "The broader forms of care that capitalism’s value system does recognize, and commodifies as labor for hire, are at the very bottom in terms of value recognition."
 - **Key Facts/Data**: The specific image of a woman as a paid nurse versus the same person caring for a family member is a human illustration (Entry 21). It is not a quotation from this source. The underlying split — hired care counted, family care invisible — is in the 2017 text.
 
+### Source 29: Unmerged v2.0 branch of the OVN License repository (archived)
+
+- **Author/Organization**: Sensorica, OVN License repository
+- **URL**: https://github.com/Sensorica/ovn-license/tree/archive/v2.0
+- **Date**: 2026-02-24 (commit `826f614`); branch archived as the `archive/v2.0` tag on 2026-12-15
+- **Type**: Earlier license text (software license with a contribution pie chart), changelog, rationale, compatibility analyses
+- **Authority Level**: Historical draft (never merged, never tagged); copied to `history/v2.0/`
+- **Summary**: Source of the legal clauses the 0.1 lacked: warranty and liability, termination and reinstatement, anti-circumvention and a non-zero floor, network validation, good faith and technical failure, later versions, the development and interoperability exclusions, the unreachable contributor rule, CAL-1.0 dual licensing.
+- **Key Facts/Data**: Every point retained is listed with its decision in Source 30.
+
+### Source 30: 0.1-to-main brainstorm board
+
+- **Author/Organization**: Drafted by SoushAI (Soushi's AI assistant), decided by Soushi (Entries 24 to 26)
+- **URL/Path**: `brainstorm-0.1-vers-main.md` (source, French), `brainstorm-0.1-vers-main.html` (offline page)
+- **Date**: 2026-12-08 to 2026-12-15
+- **Type**: Decision board
+- **Authority Level**: Record of decisions (not legal advice; clauses UNVERIFIED until counsel review)
+- **Summary**: Compares the 0.1 text with the v2.0 branch, sorts the v2.0 ideas missing from 0.1, records the eleven decisions that shaped `LICENSE.md`, the plan of pull request #2, and the post-merge tag and branch decisions. Closes with a Provenance block separating human decisions from assistant drafting.
+- **Key Facts/Data**: The Layer 2 correction (Group commits; PPRs to individual agents through their Groups, never to NDOs) fixed Part III §2 of the 0.1 text.
+
 ## RESEARCH SUMMARY
 
 ### Intention and draft authority
